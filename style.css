@@ -1,0 +1,278 @@
+/* --- Luxury Cyber Token Variables --- */
+:root {
+    --bg-void: #030305;
+    --surface-obsidian: rgba(13, 13, 18, 0.85);
+    --border-gold: rgba(212, 163, 89, 0.2);
+    
+    /* Luxury Tech Accents */
+    --gold-foil: #d4a359;
+    --deep-iris: #623cea;
+    --text-pure: #ffffff;
+    --text-muted: #6e7583;
+    
+    --font-display: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    background-color: var(--bg-void);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    background-image: 
+        radial-gradient(circle at 50% 20%, rgba(212, 163, 89, 0.05) 0%, transparent 45%),
+        radial-gradient(circle at 20% 80%, rgba(98, 60, 234, 0.03) 0%, transparent 40%);
+}
+
+/* --- Premium Obsidian Chassis --- */
+.premium-card {
+    background: var(--surface-obsidian);
+    border: 1px solid var(--border-gold);
+    border-radius: 20px;
+    width: 100%;
+    max-width: 380px;
+    padding: 44px 32px 36px 32px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(30px);
+    -webkit-backdrop-filter: blur(30px);
+    box-shadow: 
+        0 30px 70px rgba(0, 0, 0, 0.8),
+        inset 0 1px 0px rgba(255, 255, 255, 0.05);
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.5s;
+}
+
+.premium-card:hover {
+    transform: translateY(-5px) scale(1.01);
+    border-color: rgba(212, 163, 89, 0.4);
+    box-shadow: 
+        0 40px 80px rgba(0, 0, 0, 0.9),
+        inset 0 1px 0px rgba(255, 255, 255, 0.08),
+        0 0 30px rgba(212, 163, 89, 0.03);
+}
+
+/* Luxury Soft Top Flare */
+.ambient-flare {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold-foil), transparent);
+}
+
+/* --- Profile Graphic Zone --- */
+.avatar-zone {
+    position: relative;
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 28px auto;
+}
+
+/* SVG Character container styling */
+.cyber-character-svg {
+    width: 100%;
+    height: 100%;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    background: #09090d;
+    position: relative;
+    z-index: 2;
+    display: block;
+}
+
+.hexa-outer {
+    position: absolute;
+    inset: -6px;
+    border-radius: 22px;
+    background: linear-gradient(135deg, var(--gold-foil), rgba(98, 60, 234, 0.3));
+    z-index: 1;
+    opacity: 0.4;
+    transition: transform 0.4s ease;
+}
+
+.premium-card:hover .hexa-outer {
+    transform: rotate(5deg);
+    opacity: 0.6;
+}
+
+/* --- Identity System --- */
+.identity-block {
+    margin-bottom: 32px;
+}
+
+.user-name {
+    font-family: var(--font-display);
+    color: var(--text-pure);
+    font-size: 1.85rem;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    margin-bottom: 8px;
+}
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(212, 163, 89, 0.04);
+    border: 1px solid rgba(212, 163, 89, 0.12);
+    padding: 5px 16px;
+    border-radius: 4px;
+    color: var(--gold-foil);
+    font-family: var(--font-display);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+/* --- Structured Stats Row --- */
+.stats-grid {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 32px;
+    background: rgba(255, 255, 255, 0.01);
+    border: 1px solid rgba(255, 255, 255, 0.02);
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.stat-tile {
+    flex: 1;
+    text-align: center;
+}
+
+.stat-number {
+    display: block;
+    font-family: var(--font-display);
+    color: var(--text-pure);
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-bottom: 2px;
+}
+
+.stat-tag {
+    display: block;
+    color: var(--text-muted);
+    font-family: var(--font-body);
+    font-size: 0.7rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+}
+
+.divider-line {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(212, 163, 89, 0.15), transparent);
+    margin-bottom: 32px;
+}
+
+/* --- Protocols Section --- */
+.specs-section {
+    text-align: left;
+    margin-bottom: 32px;
+}
+
+.section-heading {
+    font-family: var(--font-display);
+    color: var(--text-pure);
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin-bottom: 16px;
+    text-align: center;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.specs-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.spec-chip {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    padding: 14px 16px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    transition: background 0.2s;
+}
+
+.spec-chip:hover {
+    background: rgba(255, 255, 255, 0.04);
+}
+
+.spec-icon {
+    font-size: 0.85rem;
+    width: 16px;
+}
+
+.spec-icon.gold { color: var(--gold-foil); }
+.spec-icon.purple { color: var(--deep-iris); }
+.spec-icon.ash { color: #94a3b8; }
+
+.spec-text {
+    font-family: var(--font-body);
+    color: #cbd5e1;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+/* --- Environmental Footer --- */
+.env-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: var(--text-muted);
+    font-family: var(--font-body);
+    font-size: 0.78rem;
+    margin-bottom: 32px;
+}
+
+.branch-icon {
+    color: var(--deep-iris);
+}
+
+.env-highlight {
+    color: var(--text-pure);
+    font-weight: 600;
+}
+
+/* --- Premium Metallic Action Button --- */
+.action-btn {
+    width: 100%;
+    height: 50px;
+    background: linear-gradient(135deg, #e5b869, var(--gold-foil));
+    color: #0b0b0f;
+    border: none;
+    border-radius: 8px;
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 25px rgba(212, 163, 89, 0.15);
+    transition: all 0.3s ease;
+}
+
+.action-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 30px rgba(212, 163, 89, 0.3);
+    filter: brightness(1.1);
+}
